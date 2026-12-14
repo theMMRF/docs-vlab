@@ -26,6 +26,12 @@ For example:
 
 Within the MMRF Virtual Lab, processed genomic outputs and summary-level files from historic IA releases can be accessed through the Repository.
 
+## Reference Genome
+
+All processed genomic data in the CoMMpass IA24 dataset were generated using the reference genome FASTA file `GRCh38tgen_decoy_alts_hla.fa`.
+
+For downstream analyses that require a reference genome, use this file to maintain consistency with the IA24 processed data. To obtain the file, contact [virtuallab@themmrf.org](mailto:virtuallab@themmrf.org).
+
 ---
 
 *© The Multiple Myeloma Research Foundation. All rights reserved.*
